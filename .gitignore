@@ -1,0 +1,38 @@
+.httr-oauth
+
+# ── Secrets / sensitive data — NEVER commit ─────────────────
+# credentials.enc, audit_trail.enc
+*.enc
+# encryption keys (data/cred.key etc.)
+*.key
+# serialized secrets (data/droptoken.RDS etc.)
+*.RDS
+*.rds
+# cloud data cache (patient / randomization data)
+dropbox_data/
+# local encrypted cache + keys
+data/
+# dated backups (contain keys, creds, patient data)
+backup/
+
+# ── Generated documents ─────────────────────────────────────
+*.docx
+*.pdf
+
+# ── App-generated / sensitive logs ──────────────────────────
+log.csv
+
+# ── Old / superseded app versions ───────────────────────────
+app_old*.R
+
+# ── R / RStudio artifacts ───────────────────────────────────
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# ── OS / editor cruft ───────────────────────────────────────
+.DS_Store
+Thumbs.db
+~$*
